@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/ricardomota/Library/Application Support/Herd/bin/php84",
+            "args": [
+                "/Users/ricardomota/Documents/projects/purplelist-mobile/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
