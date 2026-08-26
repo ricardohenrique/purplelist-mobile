@@ -13,6 +13,7 @@ class PurpleList extends NativeComponent
         return Webview::make((string) config('services.purplelist.url'))
             ->setProp('javascript', true)
             ->setProp('dom_storage', true)
-            ->fullscreen();
+            ->fill()
+            ->safeArea();
     }
 }
